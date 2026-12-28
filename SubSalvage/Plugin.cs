@@ -32,9 +32,9 @@ public sealed class Plugin : IDalamudPlugin
 
     // Salvaged and Extravagant Salvaged Ring, Bracelet, Earring and Necklace, checked against the game data.
     public static readonly uint[] SalvagedItems = [22500, 22501, 22502, 22503, 22504, 22505, 22506, 22507];
-    // Gems and ingots from the MOJ and OJ routes: Gold Ingot, Platinum Ingot, Ruby, Star Ruby, Diamond,
-    // Emerald, Sapphire, Star Sapphire. Checked against the game data.
-    public static readonly uint[] RouteDrops = [5069, 9360, 5187, 12544, 5188, 5189, 5192, 12545];
+    // Junk from the MOJ and OJ routes: Gold Ingot, Platinum Ingot, Ruby, Star Ruby, Diamond,
+    // Emerald, Sapphire, Star Sapphire, Vivianite, Raw Celestine, Marine Wax Ester. Checked against the game data.
+    public static readonly uint[] RouteDrops = [5069, 9360, 5187, 12544, 5188, 5189, 5192, 12545, 12224, 12223, 23222];
 
     private static readonly InventoryType[] Bags =
         [InventoryType.Inventory1, InventoryType.Inventory2, InventoryType.Inventory3, InventoryType.Inventory4];

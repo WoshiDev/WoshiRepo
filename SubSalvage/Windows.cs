@@ -51,7 +51,9 @@ public sealed class MainWindow(Plugin plugin) : Window("Sub Salvage###SubSalvage
         var c = Plugin.Config;
         if (ImGui.Checkbox("Include default MOJ/OJ drops", ref c.IncludeRouteDrops)) Plugin.SaveConfig();
         ImGui.Indent();
+        ImGui.PushTextWrapPos(0); // wrap at the window edge
         ImGui.TextDisabled(string.Join(", ", Plugin.RouteDrops.Select(Plugin.ItemName)));
+        ImGui.PopTextWrapPos();
         ImGui.Unindent();
 
         ImGui.TextDisabled("Your items (sold first):");
